@@ -42,7 +42,7 @@ function FadeUp({ children, delay = 0, className = "" }: { children: ReactNode; 
 const PROCESS_STEPS = [
   { n: "01", label: "Apply", desc: "Complete our application. One form, one attempt to understand your household." },
   { n: "02", label: "We review", desc: "We read every application carefully. This takes up to two weeks." },
-  { n: "03", label: "Video call", desc: "Shortlisted applicants speak with us. We want to meet you before your puppy does." },
+  { n: "03", label: "Further verification", desc: "Shortlisted applicants hear from us directly. We want to know you a little before your puppy does." },
   { n: "04", label: "Meet your puppy", desc: "If we proceed, we arrange a visit. The puppy will tell you the rest." },
 ];
 

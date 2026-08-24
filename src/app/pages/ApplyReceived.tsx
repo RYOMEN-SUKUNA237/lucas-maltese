@@ -6,7 +6,7 @@ const timeline = (slaDays: string) => [
   { label: "Application received", detail: "We have your application and will read it in full.", done: true },
   { label: "We review", detail: `Every application is read carefully. This takes up to ${slaDays} days.`, done: false },
   { label: "You hear from us", detail: "We will email and WhatsApp you with our decision or a request to speak.", done: false },
-  { label: "Video call (if shortlisted)", detail: "We want to speak with you before we match a puppy to your household.", done: false },
+  { label: "Further verification (if shortlisted)", detail: "We follow up to confirm a few details and get to know your household before we match a puppy to it.", done: false },
   { label: "Visiting day", detail: "If we proceed, we arrange a time for you to meet the puppy.", done: false },
 ];
 

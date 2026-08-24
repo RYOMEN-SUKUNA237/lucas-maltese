@@ -9,11 +9,11 @@ const FAQ = [
   },
   {
     q: "Do you ship puppies internationally?",
-    a: "We do place puppies internationally, but we require a video call before any placement and we do not ship puppies unaccompanied. We work with adopters to plan a collection visit or to arrange a trusted carrier. The logistics are the adopter's responsibility; we provide all health documentation and export support.",
+    a: "We do place puppies internationally, but we complete our verification steps before any placement and we do not ship puppies unaccompanied. We work with adopters to plan a collection visit or to arrange a trusted carrier. The logistics are the adopter's responsibility; we provide all health documentation and export support.",
   },
   {
     q: "How long does the process take?",
-    a: "We read applications within two weeks. If we invite you to a video call, we usually schedule within another week. Visiting day is arranged based on the puppy's readiness to leave us — typically eight to ten weeks of age. From application to collection, the process usually takes four to eight weeks.",
+    a: "We read applications within two weeks. If we take your application further, the additional verification usually adds about another week. Visiting day is arranged based on the puppy's readiness to leave us — typically eight to ten weeks of age. From application to collection, the process usually takes four to eight weeks.",
   },
   {
     q: "Can I choose which puppy I want?",
